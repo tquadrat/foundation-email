@@ -12,4 +12,4 @@ This library module makes email available to your project, together with the ext
    </dependency>
    ```
 ---  
-Last updated: 2026-12-20T13:50:04.232141489+01:00[Europe/Berlin]
+Last updated: 2026-12-20T14:38:32.195368281+01:00[Europe/Berlin]
