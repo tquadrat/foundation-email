@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * Copyright © 2002-2024 by Thomas Thrien.
+ * Copyright © 2002-2026 by Thomas Thrien.
  * All Rights Reserved.
  * ============================================================================
  * Licensed to the public under the agreements of the GNU Lesser General Public
@@ -18,7 +18,7 @@
 package org.tquadrat.foundation.email;
 
 import static java.lang.String.format;
-import static org.apiguardian.api.API.Status.STABLE;
+import static org.apiguardian.api.API.Status.DEPRECATED;
 import static org.tquadrat.foundation.lang.Objects.nonNull;
 
 import java.io.Serial;
@@ -43,14 +43,20 @@ import jakarta.mail.internet.InternetAddress;
  *  calls the constructor
  *  {@link InternetAddress#InternetAddress(String)}.</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: EmailAddressStringConverter.java 1110 2024-03-04 15:26:06Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: EmailAddressStringConverter.java 1362 2026-12-27 10:22:01Z tquadrat $
  *  @since 0.4.2
  *
  *  @UMLGraph.link
+ *
+ *  @deprecated Because of the introduction of
+ *      {@code org.tquadrat.foundation.value.EmailAddressStringConverter} I now
+ *      have a naming conflict with this class. Therefore, I replaced it by
+ *      {@link InternetAddressStringConverter}.
  */
-@ClassVersion( sourceVersion = "$Id: EmailAddressStringConverter.java 1110 2024-03-04 15:26:06Z tquadrat $" )
-@API( status = STABLE, since = "0.4.2" )
+@ClassVersion( sourceVersion = "$Id: EmailAddressStringConverter.java 1362 2026-12-27 10:22:01Z tquadrat $" )
+@API( status = DEPRECATED, since = "0.4.2" )
+@Deprecated( since = "0.25.18", forRemoval = true )
 public final class EmailAddressStringConverter implements StringConverter<InternetAddress>
 {
         /*-----------*\

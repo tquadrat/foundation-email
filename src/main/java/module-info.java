@@ -32,7 +32,7 @@ module org.tquadrat.foundation.email
 
     //---* The StringConverters *----------------------------------------------
     provides org.tquadrat.foundation.lang.StringConverter with
-        org.tquadrat.foundation.email.EmailAddressStringConverter;
+        org.tquadrat.foundation.email.InternetAddressStringConverter;
 }
 
 /*
